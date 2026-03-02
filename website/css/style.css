@@ -1,0 +1,211 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #1e1e2f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Hero */
+.hero {
+    background-color: #2c3e6b;
+    color: white;
+    padding: 50px 30px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.hero h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background-color: #00aaff;
+    color: white;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #0088cc;
+}
+
+/* Caixas de info */
+.info-boxes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.box {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    flex: 1;
+    min-width: 220px;
+}
+
+.box h3 {
+    margin-top: 0;
+}
+
+/* Seções internas */
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    border-bottom: 2px solid #2c3e6b;
+    padding-bottom: 6px;
+    color: #1e1e2f;
+}
+
+/* Serviços */
+.servicos-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.servico-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    flex: 1;
+    min-width: 220px;
+}
+
+.servico-card h3 {
+    margin-top: 0;
+    color: #2c3e6b;
+}
+
+/* Formulário */
+form {
+    background: white;
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    max-width: 600px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 9px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.95em;
+    font-family: Arial, sans-serif;
+}
+
+form textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+form button {
+    background-color: #2c3e6b;
+    color: white;
+    padding: 10px 28px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #1a2a50;
+}
+
+/* 404 */
+.pagina-404 {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.pagina-404 h2 {
+    font-size: 5em;
+    color: #2c3e6b;
+    margin-bottom: 0;
+    border: none;
+}
+
+.pagina-404 p {
+    font-size: 1.1em;
+    margin: 10px 0 24px;
+}
+
+/* Contato info */
+.contato-info {
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+footer {
+    background-color: #1e1e2f;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    margin-top: 40px;
+}
+
+/* Responsivo básico */
+@media (max-width: 600px) {
+    .info-boxes, .servicos-lista {
+        flex-direction: column;
+    }
+}
