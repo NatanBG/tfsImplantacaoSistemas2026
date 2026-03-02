@@ -1,7 +1,7 @@
-# NexaTech - Documentação da Empresa
+# TheckCorp - Documentação da Empresa
 
 ## Informações Gerais
-- **Nome:** NexaTech
+- **Nome:** TheckCorp
 - **Ramo:** Tecnologia da Informação 
 - **Fundação:** 2020
 

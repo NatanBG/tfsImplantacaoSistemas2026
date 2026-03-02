@@ -1,18 +1,18 @@
-# Documentação Técnica - NexaTech
+# Documentação Técnica - TheckCorp
 
 ## Servidor Web
 - **Software:** Nginx
 - **Sistema:** Ubuntu 24.04
 - **Porta:** 80
-- **Root:** /var/www/NexaTech
+- **Root:** /var/www/TheckCorp
 
 ## Virtual Host
-O arquivo de configuração está em `/etc/nginx/sites-available/nexatech`
-e ativado via link simbólico em `/etc/nginx/sites-enabled/nexatech`.
+O arquivo de configuração está em `/etc/nginx/sites-available/TheckCorp`
+e ativado via link simbólico em `/etc/nginx/sites-enabled/TheckCorp`.
 
 ## Logs
-- **Acesso:** /var/log/nginx/nexatech_access.log
-- **Erro:** /var/log/nginx/nexatech_error.log
+- **Acesso:** /var/log/nginx/TheckCorp_access.log
+- **Erro:** /var/log/nginx/TheckCorp_error.log
 
 ## Permissões
 - Arquivos do site: `chmod 755`
@@ -36,8 +36,8 @@ sudo nginx -t
 sudo systemctl restart nginx
 
 # Logs de acesso
-sudo tail -f /var/log/nginx/nexatech_access.log
+sudo tail -f /var/log/nginx/TheckCorp_access.log
 
 # Logs de erro
-sudo tail -f /var/log/nginx/nexatech_error.log
+sudo tail -f /var/log/nginx/TheckCorp_error.log
 ```

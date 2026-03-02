@@ -1,10 +1,15 @@
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, sans-serif;
-    margin: 0;
     background-color: #f4f4f4;
     color: #333;
 }
@@ -12,22 +17,40 @@ body {
 header {
     background-color: #1e1e2f;
     color: white;
-    padding: 20px;
-    text-align: center;
+    padding: 14px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
 }
 
-header h1 {
-    margin: 0 0 10px 0;
-}
-
-nav a {
-    color: white;
-    margin: 0 15px;
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
     text-decoration: none;
 }
 
+.logo-nome {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #cdd5f0;
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 0.95em;
+    padding: 6px 10px;
+    border-radius: 5px;
+    transition: background 0.2s, color 0.2s;
+}
+
 nav a:hover {
-    text-decoration: underline;
+    background-color: rgba(255,255,255,0.12);
+    color: #ffffff;
 }
 
 main {
@@ -66,10 +89,13 @@ main {
     text-decoration: none;
     font-size: 1em;
     cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
 }
 
 .btn:hover {
     background-color: #0088cc;
+    transform: translateY(-2px);
 }
 
 /* Caixas de info */
@@ -87,6 +113,12 @@ main {
     padding: 20px;
     flex: 1;
     min-width: 220px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
 }
 
 .box h3 {
@@ -118,6 +150,12 @@ section h2 {
     padding: 20px;
     flex: 1;
     min-width: 220px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.servico-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
 }
 
 .servico-card h3 {
@@ -150,6 +188,18 @@ form textarea {
     border-radius: 5px;
     font-size: 0.95em;
     font-family: Arial, sans-serif;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #00aaff;
+    box-shadow: 0 0 0 3px rgba(0,170,255,0.15);
+}
+    font-size: 0.95em;
+    font-family: Arial, sans-serif;
 }
 
 form textarea {
@@ -165,10 +215,12 @@ form button {
     border-radius: 5px;
     font-size: 1em;
     cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
 }
 
 form button:hover {
     background-color: #1a2a50;
+    transform: translateY(-2px);
 }
 
 /* 404 */

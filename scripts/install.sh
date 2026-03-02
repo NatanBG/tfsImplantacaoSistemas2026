@@ -5,20 +5,20 @@ sudo apt update
 sudo apt install -y nginx
 
 # Cria a pasta do site
-sudo mkdir -p /var/www/NexaTech
+sudo mkdir -p /var/www/TheckCorp
 
 # Copia os arquivos do site
-sudo cp -r website/* /var/www/NexaTech/
+sudo cp -r website/* /var/www/TheckCorp/
 
 # Configura permissões
-sudo chown -R www-data:www-data /var/www/NexaTech
-sudo chmod -R 755 /var/www/NexaTech
+sudo chown -R www-data:www-data /var/www/TheckCorp
+sudo chmod -R 755 /var/www/TheckCorp
 
 # Copia a configuração do virtual host
-sudo cp nginx/site.conf /etc/nginx/sites-available/nexatech
+sudo cp nginx/site.conf /etc/nginx/sites-available/TheckCorp
 
 # Ativa o site
-sudo ln -sf /etc/nginx/sites-available/nexatech /etc/nginx/sites-enabled/nexatech
+sudo ln -sf /etc/nginx/sites-available/TheckCorp /etc/nginx/sites-enabled/TheckCorp
 
 # Habilita nginx no boot e reinicia
 sudo systemctl enable nginx
