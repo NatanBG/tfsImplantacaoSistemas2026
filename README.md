@@ -19,7 +19,7 @@
 ### Instalação
 ```bash
 # Clone o repositório
-git clone [URL_DO_SEU_REPO]
+git clone https://github.com/NatanBG/tfsImplantacaoSistemas2026.git
 cd TF01
 
 # Execute o script de instalação
